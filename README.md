@@ -14,10 +14,14 @@ agents-mvp-talk-examples/
 │   ├── README.md
 │   ├── rag_freshness_demo.py
 │   └── data/
-└── semantic_cache_demo/         # Demo 2: Semantic caching wins
+├── semantic_cache_demo/         # Demo 2: Semantic caching wins
+│   ├── README.md
+│   ├── semantic_cache_demo.py
+│   └── data/
+└── injection_copilot_demo/      # Demo 3: Prompt injection + co-pilot
     ├── README.md
-    ├── semantic_cache_demo.py
-    └── data/
+    ├── injection_copilot_demo.py
+    └── malicious.html
 ```
 
 ## Available Demos
@@ -43,6 +47,17 @@ agents-mvp-talk-examples/
 - Cache hit progression: LLM miss → semantic hit → exact hit
 
 **Run:** `cd semantic_cache_demo && python semantic_cache_demo.py demo`
+
+### 3. Injection + Co-Pilot Demo
+**Purpose:** Shows indirect prompt injection from scraped pages and how co-pilot confirmation provides mitigation.
+
+**Key Concepts:**
+- Indirect prompt injection (HTML comments, hidden elements, data attributes)
+- Agent tool execution with allowlists
+- Co-pilot human-in-the-loop confirmation
+- LLM influence from malicious content
+
+**Run:** `cd injection_copilot_demo && python injection_copilot_demo.py run --url http://localhost:8009/malicious.html --mode copilot --llm gemini --verbose`
 
 ## Quick Setup
 
@@ -78,14 +93,17 @@ agents-mvp-talk-examples/
 - **ChromaDB** - Vector database for semantic search
 - **Rich** - Beautiful terminal output
 - **NumPy/scikit-learn** - Vector operations
+- **httpx** - HTTP requests
+- **BeautifulSoup** - HTML parsing
 
 ## Talk-Ready Features
 
-Both demos include:
+All demos include:
 - ✅ **Rich terminal output** with tables and colors
 - ✅ **Timing metrics** for performance comparisons  
 - ✅ **Clear progression stories** suitable for live demos
 - ✅ **Error handling** for robust presentations
 - ✅ **Configurable parameters** for different scenarios
+- ✅ **Verbose logging** for deep-dive explanations
 
 Perfect for demonstrating AI agent optimization patterns! 🚀 

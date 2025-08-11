@@ -3,4 +3,6 @@ numpy
 scikit-learn
 chromadb
 rich
-python-dotenv 
+python-dotenv
+httpx
+beautifulsoup4 
