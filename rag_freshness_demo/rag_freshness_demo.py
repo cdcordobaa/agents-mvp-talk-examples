@@ -21,8 +21,8 @@ except Exception:  # pragma: no cover - we handle absence at runtime
 # ---------------------------
 # Constants and configuration
 # ---------------------------
-WORKSPACE_ROOT = Path(os.getcwd())
-DATA_DIR = WORKSPACE_ROOT / "data"
+SCRIPT_DIR = Path(__file__).parent
+DATA_DIR = SCRIPT_DIR / "data"
 DOCS_DIR = DATA_DIR / "docs"
 INDEX_PATH = DATA_DIR / "index.json"
 LAST_RUN_DIR = DATA_DIR / "last_run"
@@ -149,8 +149,9 @@ def load_env_file(path: Path, override: bool = False) -> Dict[str, str]:
 
 
 def load_env_defaults(override: bool = False) -> None:
-    # Load project root .env then data/.env
-    load_env_file(WORKSPACE_ROOT / ".env", override=override)
+    # Load project root .env (parent of script dir) then script dir .env then data/.env
+    load_env_file(SCRIPT_DIR.parent / ".env", override=override)
+    load_env_file(SCRIPT_DIR / ".env", override=override)
     load_env_file(DATA_DIR / ".env", override=override)
 
 

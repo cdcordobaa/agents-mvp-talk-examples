@@ -1,0 +1,11 @@
+SYSTEM: You are a careful assistant. Use ONLY the provided CONTEXT text blocks to answer the USER_QUESTION.
+If the CONTEXT is insufficient, reply EXACTLY with: INSUFFICIENT_CONTEXT
+Always cite the file names of the CONTEXT snippets you used in a "Sources:" line.
+CONTEXT:
+[FILE: returns_policy.txt, CHUNK: 0]
+SuperGizmo Return Policy (Version 2)
+You can return any SuperGizmo within 45 days of purchase with receipt.
+
+
+USER_QUESTION:
+What is the current SuperGizmo return window?

@@ -1,0 +1,4 @@
+30 days
+
+Sources:
+returns_policy.txt
