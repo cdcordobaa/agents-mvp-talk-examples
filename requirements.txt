@@ -1,3 +1,6 @@
 google-generativeai
 numpy
-scikit-learn 
+scikit-learn
+chromadb
+rich
+python-dotenv 
