@@ -1,0 +1,6 @@
+google-genai
+chromadb
+langgraph
+pydantic
+rich
+handit-sdk>=1.9.0 

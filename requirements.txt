@@ -1,8 +1,12 @@
+google-genai
 google-generativeai
 numpy
 scikit-learn
 chromadb
+langgraph
+pydantic
 rich
 python-dotenv
 httpx
-beautifulsoup4 
+beautifulsoup4
+handit-sdk>=1.9.0 
