@@ -63,4 +63,16 @@ Thumbs.db
 # mypy
 .mypy_cache/
 .dmypy.json
-dmypy.json 
+dmypy.json
+
+# Chroma vector database files
+**/chroma/
+**/data/chroma/
+*.bin
+chroma.sqlite3
+
+# Large data files
+**/data/**/data_level0.bin
+**/data/**/header.bin
+**/data/**/length.bin
+**/data/**/link_lists.bin 
